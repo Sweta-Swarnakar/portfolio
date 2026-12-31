@@ -5,10 +5,10 @@ import { projects, miscellaneous, section3Title, section4Title } from '../../pro
 const Works = () => {
     return (
         <>
-            <div data-aos="zoom-in-up" data-aos-once="true" className="third">
+            <div id="projects" data-aos="zoom-in-up" data-aos-once="true" className="third">
                 <>
                     <div className="pp-head-line mx-auto text-center">
-                        <h1 id="Projects" className="red-line pp-head">{section3Title}</h1>
+                        <h1 className="red-line pp-head">{section3Title}</h1>
                     </div>
                 </>
                 <div className="row">
@@ -21,7 +21,7 @@ const Works = () => {
             <div className="third">
                 <>
                     <div className="pp-head-line mx-auto text-center">
-                        <h1 id="Projects" className="red-line pp-head">{section4Title}</h1>
+                        <h1 className="red-line pp-head">{section4Title}</h1>
                     </div>
                 </>
                 <div className="row">

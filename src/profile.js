@@ -1,209 +1,94 @@
-// Change website animations
-const animation = {
-  // make it false to switch off fade-up animation
-  animate: true,
-  // animation playing duration
-  duration: 750,
-  // if true, animation plays only once when element comes on screen
-  once: false,
+export const animation = { animate: true, duration: 750, once: false };
+export const header = { name: "Sweta Swarnakar" };
+export const background = { type: "Particle" };
+export const section2title = "About Me";
+export const about = {
+  paragraph: "I'm a Software Engineer with 4+ years of experience building and maintaining web applications in product-driven environments. I specialize in frontend development with React.js and JavaScript, with hands-on experience in backend development using Node.js and Express.js. I enjoy building scalable applications, developing intuitive user experiences, and solving engineering problems that make products better.",
 };
-// Change your display name on tha landing display
-const header = {
-  name: "Sweta Swarnakar",
-};
-const background = {
-  // Options: Snow or Particle
-  type: "Particle",
-};
-// Write a para about yourself here
-// To update your image, go to './styles/images.css'
-const section2title = "About Me";
-const about = {
-  paragraph:
-    `Hi, I'm Sweta Swarnakar, a Full-Stack Developer with 4 years plus of experience in building modern web applications using Ember.js, Node.js, and MongoDB.
-    I focus on creating scalable backend systems and clean, responsive frontend experiences while continuously learning and improving as a developer.`
-};
-// Edit your skill and the percentage you know about it
-// To Add a skill, copy any one below and paste it after the last comma
-const skillsBar = [
-  {
-    name: "HTML5",
-    // To add a custom svg instead of font-awesome icons, add svg path below otherwise just comment it out
-    svg: "M0 32l34.9 395.8L191.5 480l157.6-52.2L384 32H0zm308.2 127.9H124.4l4.1 49.4h175.6l-13.6 148.4-97.9 27v.3h-1.1l-98.7-27.3-6-75.8h47.7L138 320l53.5 14.5 53.7-14.5 6-62.2H84.3L71.5 112.2h241.1l-4.4 47.7z",
-    faClass: "fab fa-html5",
-  },
-  {
-    name: "CSS3",
-    // svg: '',
-    faClass: "fab fa-css3",
-  },
-  {
-    name: "Javascript",
-    // svg: '',
-    faClass: "fab fa-js",
-  },
-  // {
-  //   name: "SASS",
-  //   // svg: '',
-  //   faClass: "fab fa-sass",
-  // },
-  {
-    name: "Node js",
-    // svg: '',
-    faClass: "fab fa-node",
-  },
-  {
-    name: "Python",
-    // svg: '',
-    faClass: "fab fa-python",
-  },
- 
- 
-  {
-    name: "MongoDb",
-    // svg: '',
-    faClass: "fas fa-database",
-  },
-  {
-    name: "React",
-    // svg: '',
-    faClass: "fab fa-react",
-  },
 
-  
+export const skillsBar = [
+  { name: "JavaScript (ES6+)", faClass: "fab fa-js" },
+  { name: "React.js", faClass: "fab fa-react" },
+  { name: "HTML5", faClass: "fab fa-html5" },
+  { name: "CSS3", faClass: "fab fa-css3" },
+  { name: "SCSS", faClass: "fab fa-sass" },
+  { name: "Redux", faClass: "fas fa-code-branch" },
+  { name: "Node.js", faClass: "fab fa-node" },
+  { name: "Express.js", faClass: "fas fa-server" },
+  { name: "REST APIs", faClass: "fas fa-exchange-alt" },
+  { name: "JWT Authentication", faClass: "fas fa-key" },
+  { name: "MongoDB", faClass: "fas fa-database" },
+  { name: "SQL", faClass: "fas fa-database" },
+  { name: "Redis", faClass: "fas fa-memory" },
+  { name: "Git", faClass: "fab fa-git-alt" },
+  { name: "GitHub", faClass: "fab fa-github" },
+  { name: "CI/CD", faClass: "fas fa-code-branch" },
+  { name: "Vercel", faClass: "fas fa-cloud" },
+  { name: "Netlify", faClass: "fas fa-cloud" },
+  { name: "Render", faClass: "fas fa-cloud" },
 ];
-// Edit your projects, its name, your skills used to make it, and the url.
-// You can omit freely anything if you dont have it
-// To Add a Project, copy any one below and paste it after the last comma and increment the id's project number
-const section3Title = "Past Projects";
-const projects = [
 
-  {
-    // Add image in './styles/images.css' in #project5
-    id: "project1",
-    name: "InkForge – AI Powered Book Discovery Platform",
-    des: "A full-stack application for discovering and exploring books with ML-based recommendations, featuring dynamic filtering and seamless frontend-backend integration.",
-    skills: ["React (Vite)", "Node.js", "Express.js", "MongoDB", "Python(ML Service)", "REST APIs", "Vercel", "Render"],
-    
-    url: "https://inkforge-web.vercel.app",
-    link: "https://github.com/Sweta-Swarnakar/hybrid-ml-recommendation-platform"
-  },
+export const education = {
+  // TODO: Add verified qualification, institution, graduation year, and location.
+  qualification: "B.Tech in Electronics & Communication Engineering",
+  institution: "MAKAUT",
+  details: "Graduated in 2019 | GPA: 7.84/10 | 4-year undergraduate program",
+};
+export const experience = {
+  company: "Freshworks",
+  role: "Software Engineer",
+  // TODO: Add verified employment dates and location.
+  period: "9th May 2022 - 8th May 2026",
+  technologies: ["JavaScript", "React.js", "Node.js", "Express.js", "API Integration"],
+};
 
+export const section3Title = "Selected Projects";
+export const projects = [
   {
-    // Add image in './styles/images.css' in #project5
-    id: "project2",
-    name: "Myntra Clone website",
-    des: "An Ecommerce fashion based website",
-    skills: ["HTML, CSS, JS, React, Json server, material Ui, redux"],
-    
-    url: "https://myntraweb13.netlify.app/",
-    link: "https://github.com/ShaikRiyazuddin/Myntra_Clone"
+    id: "project1", name: "InkForge — AI Powered Book Discovery Platform",
+    des: "A full-stack book discovery platform combining a React frontend, Node.js API, and Python recommendation service. The repository documents book browsing, authenticated reading and downloads, preference-based recommendations, Redis caching, and an EPUB reader.",
+    skills: ["React (Vite)", "Node.js", "Express.js", "MongoDB", "Redis", "REST APIs"],
+    url: "https://inkforge-web.vercel.app", link: "https://github.com/Sweta-Swarnakar/hybrid-ml-recommendation-platform",
   },
   {
-    // Add image in './styles/images.css' in #project1
-    id: "project3",
-    name: "Orbitz.com",
-    des: "A hotel booking website",
-    skills: ["HTML, CSS, JS, local Storage"],
-    
-    url: " https://sweta-swarnakar.github.io/Orbitz-clone/",
-    link: "https://github.com/Sweta-Swarnakar/Orbitz-clone"
+    id: "project2", name: "Myntra Clone",
+    des: "A fashion ecommerce interface with product browsing and shopping flows, built as a frontend project.",
+    skills: ["HTML", "CSS", "JavaScript", "React", "Redux", "Material UI", "JSON Server"],
+    url: "https://myntraweb13.netlify.app/", link: "",
   },
   {
-    // Add image in './styles/images.css' in #project2
-    id: "project4",
-    name: "Ebay clone",
-    des: "An ecommerce website to purchase a wide range of products.",
-    skills: ["HTML, CSS, JS, Mock Server, Local storage"],
-    
-    url: " https://sweta-swarnakar.github.io/ebay-clone/",
-    link: "https://github.com/Sweta-Swarnakar/ebay-clone"
+    id: "project3", name: "Orbitz Clone",
+    des: "A hotel booking website recreation with a client-side experience backed by browser local storage.",
+    skills: ["HTML", "CSS", "JavaScript", "Local Storage"],
+    url: "https://sweta-swarnakar.github.io/Orbitz-clone/", link: "https://github.com/Sweta-Swarnakar/Orbitz-clone",
   },
   {
-    // Add image in './styles/images.css' in #project3
-    id: "project5",
-    name: "Walmart Clone",
-    des: "An ecommerce website where you can get wide range of products.",
-    skills: ["HTML, CSS, JS, Local Storage"],
-   
-    url: "https://walmart-clone.netlify.app/walmart/index001.html",
-    link: "https://github.com/pabloescobar4/Walmart-Clone"
+    id: "project4", name: "eBay Clone",
+    des: "An ecommerce interface for browsing a range of products, using a mock server and local storage.",
+    skills: ["HTML", "CSS", "JavaScript", "Mock Server", "Local Storage"],
+    url: "https://sweta-swarnakar.github.io/ebay-clone/", link: "https://github.com/Sweta-Swarnakar/ebay-clone",
   },
-
- 
   {
-    // Add image in './styles/images.css' in #project4
-    id: "project6",
-    name: "Food recipe",
-    des: "A small food recipe checking web app",
-    skills: ["HTML, CSS, JS, fetch api"],
-   
-    url: "https://foodrecipechecking.netlify.app/",
-    link: "https://github.com/Sweta-Swarnakar/food-recipe-app"
-  }
-  
+    id: "project5", name: "Food Recipe App",
+    des: "A small recipe lookup application that fetches recipe information for visitors.",
+    skills: ["HTML", "CSS", "JavaScript", "Fetch API"],
+    url: "https://foodrecipechecking.netlify.app/", link: "https://github.com/Sweta-Swarnakar/food-recipe-app",
+  },
 ];
-// Edit your Miscellaneous Activities, its name and the url.
-// You can omit freely anything if you dont have it
-// To Add a Activity, copy any one below and paste it after the last comma and increment the id's Miscellaneous number
-const section4Title = "My blogs";
-const miscellaneous = [
-  {
-    // Add image in './styles/images.css' in #misc1
-    id: "misc1",
-    name: "Clone of Orbitz.com ",
-    url: "https://sweta90.hashnode.dev/clone-of-orbitzcom-a-solo-project",
-    des: "A blog about Orbitz's Clone"
-  },
-  {
-    // Add image in './styles/images.css' in #misc2
-    id: "misc2",
-    name: "Ebay Clone",
-    url: "https://sweta90.hashnode.dev/ebay-clone-project",
-    des: "A blog about ebay clone"
-  },
-  // {
-  //   // Add image in './styles/images.css' in #misc3
-  //   id: "misc3",
-  //   name: "Miscellaneous 3",
-  //   url: "https://github.com/kaustubhai",
-  // },
+export const section4Title = "Writing";
+export const miscellaneous = [
+  { id: "misc1", name: "Clone of Orbitz.com", url: "https://sweta90.hashnode.dev/clone-of-orbitzcom-a-solo-project", des: "A blog about the Orbitz clone." },
+  { id: "misc2", name: "eBay Clone", url: "https://sweta90.hashnode.dev/ebay-clone-project", des: "A blog about the eBay clone." },
 ];
-// Contact form text, and Formspree link(to send a submit contact through their API as in contact.js)
-// To get your own jotform link, go to https://formspree.io/
-// If you hacve the link already, paste it in the contactUrl below
-const section5Title = "Get in Touch";
-const contact = {
-  // pitch:
-  //   "If you want to contact me feel free to connect with me.Here are my social media handles.",
-  
+export const section5Title = "Get in Touch";
+export const contact = {
   contactUrl: "https://formspree.io/f/xnqwpkkp",
+  pitch: "I'm always interested in connecting with engineers, recruiters, and people working on interesting products and engineering challenges.",
 };
-// Paste your respective social media links. You can omit any if you dont have it
-// Upload your resume in your drive, get the shaareable link and paste it in the resume section
-const social = {
+export const resumePath = `${process.env.PUBLIC_URL}/sweta-swarnakar-resume.pdf`;
+export const social = {
   github: "https://github.com/Sweta-Swarnakar",
-  // facebook: "https://www.facebook.com/sweta.swarnakar.7/",
-  // twitter: "https://twitter.com/sweta_tifa",
-  instagram: "https://www.instagram.com/tifalockhart321/",
   linkedin: "https://www.linkedin.com/in/sweta-swarnakar-0346b616b/",
-  resume: "https://drive.google.com/drive/folders/1elQF8cpIQDEr36Z2HC3tr2o1l_Piev2t?usp=sharing",
   Gmail: "Swarnakarsweta@gmail.com",
-  phone: "+91 8373043127"
-};
-// Dont change anything here
-export {
-  animation,
-  header,
-  background,
-  about,
-  skillsBar,
-  projects,
-  miscellaneous,
-  contact,
-  social,
-  section2title,
-  section3Title,
-  section4Title,
-  section5Title,
+  phone: "+91 8373043127",
 };
