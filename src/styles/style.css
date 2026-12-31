@@ -6,3 +6,192 @@
     --hover-color:  #ff6600;
    
 }
+
+/* Navigation follows the original orange, white and black palette. */
+body { width: 100%; }
+.portfolio-nav {
+    position: sticky;
+    top: 0;
+    z-index: 1100;
+    min-height: 54px;
+    padding: 0 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+.portfolio-nav-brand {
+    color: #000;
+    font-family: Montserrat, sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.portfolio-nav-links { display: flex; align-items: center; gap: 15px; }
+.portfolio-nav-links a {
+    color: #000;
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.portfolio-nav-links a:hover, .portfolio-nav-links a.active { color: var(--primary-color); }
+.portfolio-nav-links .portfolio-nav-resume {
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 3px;
+    padding: 4px 9px;
+}
+.see { text-decoration: none; }
+.skill-category-title { color: var(--primary-color); font-size: 1.05rem; font-weight: 500; text-align: center; margin: 18px 0 0; }
+.portfolio-nav-toggle {
+    display: none;
+    color: #000;
+    background: transparent;
+    border: 1px solid var(--primary-color);
+    border-radius: 3px;
+    width: 42px;
+    height: 38px;
+    padding: 7px 9px;
+}
+.portfolio-nav-toggle span { display: block; height: 2px; margin: 4px 0; background: currentColor; }
+body.portfolio-nav-open { overflow: hidden; }
+#home, #about, #skills, #education, #experience, #projects, #contact { scroll-margin-top: 66px; }
+.timeline-content { text-align: center; }
+.timeline-content h2 { color: var(--primary-color); font-size: 1.35rem; font-weight: 500; }
+.project-links { display: flex; gap: 25px; margin: 12px 0 0 10px; }
+.project-links a { color: #000; }
+.project-links a:hover { color: var(--hover-color); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--hover-color); outline-offset: 2px; }
+@media (max-width: 800px) {
+    .portfolio-nav { min-height: 50px; }
+    .portfolio-nav-toggle { position: relative; z-index: 1102; display: block; flex: 0 0 42px; }
+    .portfolio-nav-links {
+        display: none;
+        position: fixed;
+        z-index: 1101;
+        top: 50px;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        overflow-y: auto;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 7% 30px;
+        background: #fff;
+    }
+    .portfolio-nav-links.is-open { display: flex; }
+    .portfolio-nav-links a { padding: 11px 4px; border-bottom: 1px solid #ddd; font-size: 17px; }
+    .portfolio-nav-links .portfolio-nav-resume { margin-top: 12px; text-align: center; }
+}
+
+/* Keep the original layout while preventing narrow-screen overflow. */
+@media (max-width: 800px) {
+    .Header { height: calc(100vh - 50px); min-height: 500px; }
+    .Header h1 { left: 0; right: 0; width: calc(100% - 24px); margin: 0 auto; padding: 0 12px; font-size: clamp(1.65rem, 6.8vw, 2.5rem); white-space: normal; overflow-wrap: anywhere; }
+    .third { width: 100%; padding: 5%; }
+    .project-card { width: calc(100% - 15px) !important; max-width: 100%; margin-right: 0; }
+    .image-project { width: 100% !important; height: clamp(190px, 52vw, 300px); }
+    .gtp { top: auto; right: 10px; bottom: 10px; left: auto; width: auto; height: 68px; }
+}
+
+@media (max-width: 575px) {
+    .effect2 { width: 100%; padding: 6% 5%; }
+    .About-title-box { width: 75%; }
+    .about-text { margin-bottom: 38px; }
+    .skill__square { min-height: 72px; padding: 0 4px; }
+    .skill__square h6 { overflow-wrap: anywhere; font-size: .9rem; }
+    .pp-head-line { width: 82%; }
+    .timeline-content { overflow-wrap: anywhere; }
+}
+
+@media (max-width: 440px) {
+    .portfolio-nav { padding: 0 14px; }
+    .portfolio-nav-links { top: 50px; }
+    .Header { min-height: 460px; }
+    .line-1 { max-width: calc(100vw - 24px); font-size: clamp(1rem, 5vw, 1.44rem); }
+    .project-card { padding: 12px; }
+    .project-card h3 { overflow-wrap: anywhere; }
+}
+
+/* Small-screen layout fixes; desktop styling above remains unchanged. */
+@media (min-width: 801px) and (max-width: 1100px) {
+    #contact .git-form { width: calc(100% - 32px); max-height: none; margin: 24px 16px 0; padding-bottom: 24px; }
+    #contact .git-head-div { width: min(75%, 500px); }
+    #contact .half form { width: 100%; left: 0; padding: 24px 12px; }
+    #contact .half form input, #contact .half form textarea { width: calc(100% - 20px); margin: 8px 10px; }
+    #contact .contactInfo { max-width: 100%; overflow-wrap: anywhere; }
+}
+
+@media (max-width: 800px) {
+    body { width: 100%; overflow-x: hidden; }
+    .Header { height: calc(100vh - 50px); height: calc(100svh - 50px); }
+    .effect2 { width: 100%; margin: 6% auto; padding: 6% 5%; }
+    .about-text { width: 100%; padding: 0 2%; overflow-wrap: anywhere; }
+    .skills { padding: 5% 1%; }
+    .third { width: 100%; margin: 8% auto; padding: 5% 4%; }
+    .project-card { width: 100% !important; max-width: 100%; margin-right: 0; }
+    .image-project { width: 100% !important; height: clamp(190px, 52vw, 340px); }
+    .project-card h3 { overflow-wrap: anywhere; }
+    .project-links { flex-wrap: wrap; }
+    .timeline-content { padding: 0 4%; overflow-wrap: anywhere; }
+
+    #contact.parallax {
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 20px 12px 0;
+        background-attachment: scroll;
+        align-items: stretch;
+        justify-content: flex-start;
+    }
+    #contact .git-form { width: 100%; max-height: none; min-height: 0; margin: 0; padding: 12px 0 24px; }
+    #contact .git-head-div { width: min(90%, 480px); padding-top: 0; }
+    #contact .git-head-div h1 { font-size: clamp(1.8rem, 7vw, 2.4rem); }
+    #contact .git-form > .container { width: 100%; max-width: 100%; padding: 0; margin-top: 12px; }
+    #contact .git-cont { display: flex; flex-direction: column; width: 100%; margin: 0; }
+    #contact .half { flex: 0 0 100%; width: 100%; max-width: 100%; padding: 0 8px; }
+    #contact .half form { position: static; width: 100%; max-width: 100%; padding: 18px 8px; margin: 0; }
+    #contact .half form input, #contact .half form textarea {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 9px 0;
+        padding: 12px;
+        font-size: 16px;
+    }
+    #contact .half form textarea { min-height: 140px; }
+    #contact .half form button { margin: 12px 0; }
+    #contact .contactInfo {
+        display: block;
+        position: static;
+        width: 100%;
+        max-width: 100%;
+        margin: 8px 0 0;
+        padding: 10px 12px;
+        background: #fff;
+        overflow-wrap: anywhere;
+    }
+    #contact .contactInfo h6 { display: flex; align-items: center; gap: 8px; margin: 10px 0; font-size: clamp(1rem, 4vw, 1.15rem); }
+    #contact .contactInfo .fab { flex: 0 0 38px; width: 38px; height: auto; margin: 0; padding: 4px; font-size: 28px; }
+    #contact .contactInfo .fas { flex: 0 0 38px; width: 38px; height: auto; margin: 0; padding: 2px; font-size: 32px; }
+    #contact .contactInfo a { min-width: 0; overflow-wrap: anywhere; }
+    #contact .Copy { display: block; margin: 0 -12px; padding: 16px 12px; text-align: center; }
+}
+
+@media (max-width: 440px) {
+    .portfolio-nav { padding: 0 12px; }
+    .portfolio-nav-brand { font-size: 14px; }
+    .portfolio-nav-links { top: 50px; }
+    .portfolio-nav-links a { white-space: normal; }
+    .Header h1 { font-size: clamp(1.55rem, 7.5vw, 2rem); }
+    .line-1 { width: calc(100vw - 30px); white-space: normal; }
+    .project-card { padding: 12px; }
+    #contact .git-form > .container { padding: 0; }
+    #contact .half { padding: 0 2px; }
+}

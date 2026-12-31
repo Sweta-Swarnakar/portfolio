@@ -1,22 +1,5 @@
-import React from 'react'
-import {social } from '../../profile'
+import React from "react";
 
-
-
-const HeaderButton = () => {
-
-    return (
-        <>
-            
-            <div className="mx-auto">
-                <a href="#about"><button className="see">Checkout Portfolio<i className="fas fa-eye"></i></button></a>
-                <span>
-               
-                </span>
-            </div>
-
-        </>
-    )
+export default function HeaderButton() {
+  return <a className="see" href="#projects">View Projects <i className="fas fa-eye" aria-hidden="true" /></a>;
 }
-
-export default HeaderButton
